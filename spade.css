@@ -1,0 +1,325 @@
+*{
+  margin:0;
+  padding:0;
+  scroll-behavior: smooth;
+  box-sizing:border-box;
+}
+
+body{
+  background:#0b0b0b;
+  color:white;
+  font-family:'Manrope', sans-serif;
+  overflow-x:hidden;
+}
+
+a{
+  text-decoration:none;
+  color:white;
+}
+
+.header{
+  width:100%;
+  padding:25px 7%;
+  position:fixed;
+  top:0;
+  left:0;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  z-index:1000;
+  backdrop-filter:blur(12px);
+  background:rgba(0,0,0,0.2);
+}
+
+.logo{
+  font-size:30px;
+  font-weight:700;
+  letter-spacing:4px;
+  font-family:'Cormorant Garamond', serif;
+}
+
+.nav{
+  display:flex;
+  gap:40px;
+}
+
+.nav a{
+  font-size:15px;
+  transition:0.3s;
+}
+
+.nav a:hover{
+  color:#d4af37;
+}
+
+.nav-btn{
+  padding:14px 28px;
+  border-radius:50px;
+  background:#d4af37;
+  color:black;
+  font-weight:700;
+  transition:0.3s;
+}
+
+.nav-btn:hover{
+  transform:translateY(-3px);
+}
+
+.hero{
+  width:100%;
+  height:100vh;
+  position:relative;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  background-image:url(./AssetsFolder/hotel\ header.jpeg);
+  background-size:cover;
+  background-position:center;
+}
+
+.overlay{
+  position:absolute;
+  width:100%;
+  height:100%;
+  background:rgba(0,0,0,0.55);
+}
+
+.hero-content{
+  position:relative;
+  z-index:2;
+  width:90%;
+  max-width:900px;
+}
+
+.sub-title{
+  color:#d4af37;
+  letter-spacing:3px;
+  font-size:14px;
+}
+
+.hero h1{
+  font-size:90px;
+  line-height:1;
+  margin-top:20px;
+  font-family:'Cormorant Garamond', serif;
+}
+
+.hero p{
+  margin-top:25px;
+  font-size:18px;
+  line-height:1.8;
+  color:#d0d0d0;
+}
+
+.hero-buttons{
+  margin-top:40px;
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  flex-wrap:wrap;
+}
+
+.primary-btn{
+  padding:16px 34px;
+  background:#d4af37;
+  color:black;
+  border-radius:50px;
+  font-weight:700;
+  transition:0.3s;
+}
+
+.primary-btn:hover{
+  transform:translateY(-5px);
+}
+
+.secondary-btn{
+  padding:16px 34px;
+  border:1px solid white;
+  border-radius:50px;
+}
+
+.about{
+  padding:120px 7%;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:70px;
+  align-items:center;
+}
+
+.about-image img{
+  width:100%;
+  height:650px;
+  object-fit:cover;
+  border-radius:30px;
+}
+
+.section-tag{
+  color:#d4af37;
+  font-size:14px;
+  letter-spacing:3px;
+}
+
+.about-text h2,
+.section-header h2,
+.cta h2{
+  font-size:60px;
+  margin-top:20px;
+  line-height:1.1;
+  font-family:'Cormorant Garamond', serif;
+}
+
+.about-text p{
+  margin-top:25px;
+  color:#c8c8c8;
+  line-height:1.9;
+  margin-bottom:40px;
+}
+
+.rooms{
+  padding:120px 7%;
+}
+
+.section-header{
+  text-align:center;
+  margin-bottom:70px;
+}
+
+.room-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+  gap:35px;
+}
+
+.room-card{
+  background:#141414;
+  border-radius:30px;
+  overflow:hidden;
+  transition:0.4s;
+}
+
+.room-card:hover{
+  transform:translateY(-10px);
+}
+
+.room-image img{
+  width:100%;
+  height:340px;
+  object-fit:cover;
+}
+
+.room-content{
+  padding:30px;
+}
+
+.room-content h3{
+  font-size:35px;
+  font-family:'Cormorant Garamond', serif;
+}
+
+.room-content p{
+  margin-top:15px;
+  color:#bcbcbc;
+  line-height:1.7;
+}
+
+.room-footer{
+  margin-top:30px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.room-footer span{
+  color:#d4af37;
+  font-weight:700;
+}
+
+.room-footer a{
+  color:#d4af37;
+}
+
+.services{
+  padding:120px 7%;
+  background:#111;
+}
+
+.service-grid{
+  margin-top:70px;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:30px;
+}
+
+.service-card{
+  background:#1b1b1b;
+  padding:45px 35px;
+  border-radius:25px;
+}
+
+.service-card h3{
+  font-size:28px;
+  margin-bottom:15px;
+  font-family:'Cormorant Garamond', serif;
+}
+
+.service-card p{
+  color:#bdbdbd;
+  line-height:1.8;
+}
+
+.cta{
+  padding:140px 7%;
+  text-align:center;
+  background:
+  linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+  url(./AssetsFolder/footer\ hotel.jpeg);
+
+  background-size:cover;
+  background-position:center;
+}
+
+.cta p{
+  margin:25px auto 40px;
+  max-width:700px;
+  color:#dadada;
+  line-height:1.8;
+}
+
+
+@media(max-width:1100px){
+
+  .hero h1{
+    font-size:70px;
+  }
+
+  .about{
+    grid-template-columns:1fr;
+  }
+
+}
+
+@media(max-width:768px){
+
+  .header{
+    flex-direction:column;
+    gap:20px;
+  }
+
+  .nav{
+    gap:20px;
+    flex-wrap:wrap;
+    justify-content:center;
+  }
+
+  .hero h1{
+    font-size:52px;
+  }
+
+  .about-text h2,
+  .section-header h2,
+  .cta h2{
+    font-size:42px;
+  }
+
+}
